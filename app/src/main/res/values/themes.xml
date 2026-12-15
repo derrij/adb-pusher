@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat нужен для выбора языка на Android < 13; DayNight — светлый/тёмный фон окна до отрисовки Compose. -->
+    <style name="Theme.AdbPusher" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

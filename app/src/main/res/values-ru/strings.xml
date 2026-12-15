@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Статус подключения (верхняя панель) -->
+    <string name="status_connected">Подключено</string>
+    <string name="status_failed">Нет подключения</string>
+    <string name="status_unknown">Не подключено</string>
+
+    <!-- Разделы -->
+    <string name="section_device">Устройство</string>
+    <string name="section_files">Файлы</string>
+    <string name="section_log">Журнал</string>
+
+    <!-- Устройство -->
+    <string name="target_label">IP или IP:порт</string>
+    <string name="btn_scan">Найти</string>
+    <string name="btn_check">Проверить</string>
+    <string name="devices_hint">Устройства с ADB по Wi-Fi появятся здесь: mDNS ищет автоматически, «Найти» сканирует подсеть.</string>
+    <string name="device_source_scan">скан</string>
+    <string name="device_source_mdns">mDNS</string>
+    <string name="device_tls_note">%1$s · TLS — нужен pairing (пока не поддерживается)</string>
+    <string name="cd_selected">Выбрано</string>
+
+    <!-- Файлы -->
+    <string name="btn_clear">Очистить</string>
+    <string name="btn_add_files">Добавить файлы</string>
+    <plurals name="importing_files">
+        <item quantity="one">Копирование %d файла…</item>
+        <item quantity="few">Копирование %d файлов…</item>
+        <item quantity="many">Копирование %d файлов…</item>
+        <item quantity="other">Копирование %d файла…</item>
+    </plurals>
+    <string name="install_apks_title">Устанавливать APK</string>
+    <string name="install_apks_on">APK будут установлены (adb install -r)</string>
+    <string name="install_apks_off">APK будут скопированы как обычные файлы</string>
+    <string name="dest_dir_label">Папка на устройстве (для push)</string>
+    <string name="summary_to_install">Установить: %d</string>
+    <string name="summary_to_push">Отправить: %d</string>
+    <string name="btn_start">Запустить</string>
+    <string name="btn_retry">Повторить неудачные</string>
+    <string name="run_all_done">Всё выполнено</string>
+    <string name="empty_title">Очередь пуста</string>
+    <string name="empty_body">Добавьте один или несколько файлов / APK — они будут обработаны по очереди. Можно также «Поделиться» файлами из другого приложения.</string>
+    <string name="item_action_install">установка</string>
+    <string name="item_action_push">push</string>
+    <string name="item_installed">установлено</string>
+    <string name="item_pushed">→ %1$s</string>
+    <string name="item_cancelled">отменено</string>
+    <string name="cd_done">Готово</string>
+    <string name="cd_failed">Ошибка</string>
+    <string name="cd_cancelled">Отменено</string>
+    <string name="cd_remove">Убрать из очереди</string>
+
+    <!-- Панель выполнения -->
+    <string name="btn_cancel">Отмена</string>
+    <string name="busy_cancelling">Отмена…</string>
+    <string name="op_connect">Подключение</string>
+    <string name="op_scan">Поиск устройств</string>
+    <string name="op_transfer">Передача</string>
+    <string name="busy_file_progress">Файл %1$d из %2$d</string>
+
+    <!-- Журнал -->
+    <string name="log_empty">Пока пусто</string>
+    <string name="cd_clear_log">Очистить журнал</string>
+    <string name="cd_expand">Развернуть</string>
+    <string name="cd_collapse">Свернуть</string>
+
+    <!-- Язык -->
+    <string name="cd_language">Язык</string>
+    <string name="lang_system">Как в системе</string>
+
+    <!-- Сообщения журнала (UI) -->
+    <string name="log_cancelled">%1$s: отменено</string>
+    <string name="log_cancel_requested">Запрошена отмена…</string>
+    <string name="log_device_found">Найдено (%1$s): %2$s</string>
+    <string name="log_added">Добавлено: %1$s (%2$s)</string>
+    <string name="err_read_file">Ошибка чтения файла: %1$s</string>
+    <string name="err_open_file">Не удалось открыть %1$s</string>
+    <string name="log_connected">Подключено к %1$s — %2$s</string>
+    <string name="log_scan_start">Скан подсети (порт 5555)…</string>
+    <string name="log_scan_done">Скан завершён, найдено: %d</string>
+    <string name="log_installing">Установка %1$s…</string>
+    <string name="log_pushing">Push %1$s…</string>
+    <string name="log_no_connection_skip">Нет подключения к %1$s — остальные файлы пропущены</string>
+    <string name="summary_done">Готово: %1$d из %2$d</string>
+    <string name="summary_failed">, ошибок: %d</string>
+    <string name="summary_skipped">, пропущено: %d</string>
+
+    <!-- ADB-соединение -->
+    <string name="adb_log_eof">← соединение закрыто до ответа (EOF)</string>
+    <string name="adb_err_closed">Устройство закрыло соединение. Подтвердите подключение (отпечаток ключа) на экране целевого устройства.</string>
+    <string name="adb_log_timeout">← таймаут ожидания ответа при подключении</string>
+    <string name="adb_err_timeout">Устройство не ответило на хэндшейк за %1$d с. Проверьте, что порт открыт, ПК отключён от устройства (adbd держит одно соединение) и на экране устройства нет запроса подтверждения.</string>
+    <string name="adb_log_stls">← STLS: устройство требует TLS (wireless debugging)</string>
+    <string name="adb_err_stls">Устройство запросило TLS (режим wireless debugging). Включите обычный TCP-режим: `adb tcpip 5555` с ПК или через root/Shizuku-приложение.</string>
+    <string name="adb_log_auth_sign">← AUTH(TOKEN, %1$d байт) — отправляю подпись ключом</string>
+    <string name="adb_log_auth_pubkey">← AUTH(TOKEN) повторно — отправляю публичный ключ; ПОДТВЕРДИТЕ подключение на экране устройства!</string>
+    <string name="adb_log_auth_wait">← AUTH(TOKEN) — жду подтверждения отпечатка на устройстве…</string>
+    <string name="adb_err_service_rejected">Сервис \'%1$s\' отклонён: %2$s</string>
+    <string name="adb_err_eof">Неожиданный конец потока от устройства</string>
+    <string name="adb_err_stream_closed">Поток закрыт устройством</string>
+    <string name="adb_log_clse">← CLSE: поток закрыт устройством</string>
+    <string name="adb_err_service">Сервис: %1$s</string>
+
+    <!-- ADB-операции -->
+    <string name="op_err_file_not_found">Файл не найден: %1$s</string>
+    <string name="op_err_write_rejected">Устройство отклонило запись: %1$s</string>
+    <string name="op_err_apk_empty">APK не выбран или пустой</string>
+    <string name="op_err_install_cancelled">установка отменена</string>
+    <string name="op_stage_stream_fallback">Стриминг не получил ответа (%1$s). Пробую установку через push…</string>
+    <string name="op_err_no_response">Устройство не ответило%1$s. Проверьте экран целевого устройства: возможно, показан диалог подтверждения установки. На Xiaomi/Redmi/HyperOS часто требуется включить «Установка через USB» в параметрах разработчика.</string>
+    <string name="op_stage_service_opened">Сервис открыт: %1$s</string>
+    <string name="op_err_sent_mismatch">Передано %1$d из %2$d байт</string>
+    <string name="op_stage_apk_sent">APK передан (%1$d байт) — жду ответ от устройства…</string>
+    <string name="op_stage_push_1">Этап 1/2: записываю APK на устройство → %1$s</string>
+    <string name="op_stage_push_2">Этап 2/2: установка с устройства — %1$s</string>
+    <string name="op_stage_apk_left">APK остался на устройстве: %1$s (можно удалить)</string>
+    <string name="op_nr_timeout">нет ответа за %1$d с</string>
+    <string name="op_nr_closed">соединение закрыто без ответа</string>
+    <string name="op_err_no_result">устройство не вернуло результата установки</string>
+</resources>

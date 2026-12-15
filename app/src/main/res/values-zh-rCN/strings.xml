@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 连接状态（顶栏） -->
+    <string name="status_connected">已连接</string>
+    <string name="status_failed">连接失败</string>
+    <string name="status_unknown">未连接</string>
+
+    <!-- 分区 -->
+    <string name="section_device">设备</string>
+    <string name="section_files">文件</string>
+    <string name="section_log">日志</string>
+
+    <!-- 设备分区 -->
+    <string name="target_label">IP 或 IP:端口</string>
+    <string name="btn_scan">查找</string>
+    <string name="btn_check">检测</string>
+    <string name="devices_hint">已开启 Wi-Fi ADB 的设备会显示在这里：mDNS 会自动搜索，点击“查找”可扫描子网。</string>
+    <string name="device_source_scan">扫描</string>
+    <string name="device_source_mdns">mDNS</string>
+    <string name="device_tls_note">%1$s · TLS — 需要配对（暂不支持）</string>
+    <string name="cd_selected">已选中</string>
+
+    <!-- 文件分区 -->
+    <string name="btn_clear">清空</string>
+    <string name="btn_add_files">添加文件</string>
+    <plurals name="importing_files">
+        <item quantity="other">正在复制 %d 个文件…</item>
+    </plurals>
+    <string name="install_apks_title">安装 APK</string>
+    <string name="install_apks_on">APK 将被安装（adb install -r）</string>
+    <string name="install_apks_off">APK 将作为普通文件复制</string>
+    <string name="dest_dir_label">设备上的目标文件夹（用于推送）</string>
+    <string name="summary_to_install">待安装：%d</string>
+    <string name="summary_to_push">待发送：%d</string>
+    <string name="btn_start">开始</string>
+    <string name="btn_retry">重试失败项</string>
+    <string name="run_all_done">全部完成</string>
+    <string name="empty_title">队列为空</string>
+    <string name="empty_body">添加一个或多个文件 / APK，它们将依次处理。也可以从其他应用通过“分享”发送文件。</string>
+    <string name="item_action_install">安装</string>
+    <string name="item_action_push">推送</string>
+    <string name="item_installed">已安装</string>
+    <string name="item_pushed">→ %1$s</string>
+    <string name="item_cancelled">已取消</string>
+    <string name="cd_done">完成</string>
+    <string name="cd_failed">错误</string>
+    <string name="cd_cancelled">已取消</string>
+    <string name="cd_remove">从队列中移除</string>
+
+    <!-- 忙碌横幅 -->
+    <string name="btn_cancel">取消</string>
+    <string name="busy_cancelling">正在取消…</string>
+    <string name="op_connect">正在连接</string>
+    <string name="op_scan">正在搜索设备</string>
+    <string name="op_transfer">传输</string>
+    <string name="busy_file_progress">第 %1$d 个，共 %2$d 个文件</string>
+
+    <!-- 日志卡片 -->
+    <string name="log_empty">暂无内容</string>
+    <string name="cd_clear_log">清空日志</string>
+    <string name="cd_expand">展开</string>
+    <string name="cd_collapse">收起</string>
+
+    <!-- 语言 -->
+    <string name="cd_language">语言</string>
+    <string name="lang_system">跟随系统</string>
+
+    <!-- 日志消息（界面） -->
+    <string name="log_cancelled">%1$s：已取消</string>
+    <string name="log_cancel_requested">已请求取消…</string>
+    <string name="log_device_found">已发现（%1$s）：%2$s</string>
+    <string name="log_added">已添加：%1$s（%2$s）</string>
+    <string name="err_read_file">文件读取错误：%1$s</string>
+    <string name="err_open_file">无法打开 %1$s</string>
+    <string name="log_connected">已连接到 %1$s — %2$s</string>
+    <string name="log_scan_start">正在扫描子网（端口 5555）…</string>
+    <string name="log_scan_done">扫描完成，发现：%d</string>
+    <string name="log_installing">正在安装 %1$s…</string>
+    <string name="log_pushing">正在推送 %1$s…</string>
+    <string name="log_no_connection_skip">无法连接到 %1$s，已跳过剩余文件</string>
+    <string name="summary_done">完成：%1$d / %2$d</string>
+    <string name="summary_failed">，错误：%d</string>
+    <string name="summary_skipped">，跳过：%d</string>
+
+    <!-- ADB 连接 -->
+    <string name="adb_log_eof">← 收到回复前连接已关闭（EOF）</string>
+    <string name="adb_err_closed">设备关闭了连接。请在目标设备屏幕上确认连接（密钥指纹）。</string>
+    <string name="adb_log_timeout">← 连接时等待回复超时</string>
+    <string name="adb_err_timeout">设备未在 %1$d 秒内响应握手。请确认端口已开放、电脑已断开与该设备的连接（adbd 只保持一个连接），且设备屏幕上没有待确认的提示。</string>
+    <string name="adb_log_stls">← STLS：设备要求 TLS（无线调试）</string>
+    <string name="adb_err_stls">设备请求 TLS（无线调试模式）。请启用普通 TCP 模式：在电脑上执行 `adb tcpip 5555`，或通过 root/Shizuku 应用执行。</string>
+    <string name="adb_log_auth_sign">← AUTH(TOKEN, %1$d 字节) — 正在发送密钥签名</string>
+    <string name="adb_log_auth_pubkey">← 再次收到 AUTH(TOKEN) — 正在发送公钥；请在设备屏幕上确认连接！</string>
+    <string name="adb_log_auth_wait">← AUTH(TOKEN) — 正在等待设备上的指纹确认…</string>
+    <string name="adb_err_service_rejected">服务 \'%1$s\' 被拒绝：%2$s</string>
+    <string name="adb_err_eof">设备数据流意外结束</string>
+    <string name="adb_err_stream_closed">数据流被设备关闭</string>
+    <string name="adb_log_clse">← CLSE：数据流被设备关闭</string>
+    <string name="adb_err_service">服务：%1$s</string>
+
+    <!-- ADB 操作 -->
+    <string name="op_err_file_not_found">未找到文件：%1$s</string>
+    <string name="op_err_write_rejected">设备拒绝写入：%1$s</string>
+    <string name="op_err_apk_empty">未选择 APK 或 APK 为空</string>
+    <string name="op_err_install_cancelled">安装已取消</string>
+    <string name="op_stage_stream_fallback">流式安装无响应（%1$s）。正在尝试通过推送方式安装…</string>
+    <string name="op_err_no_response">设备无响应%1$s。请查看目标设备屏幕：可能弹出了安装确认对话框。在 Xiaomi/Redmi/HyperOS 上通常需要在开发者选项中开启“USB安装”。</string>
+    <string name="op_stage_service_opened">服务已打开：%1$s</string>
+    <string name="op_err_sent_mismatch">已发送 %1$d / %2$d 字节</string>
+    <string name="op_stage_apk_sent">APK 已发送（%1$d 字节）— 正在等待设备响应…</string>
+    <string name="op_stage_push_1">第 1/2 步：正在将 APK 写入设备 → %1$s</string>
+    <string name="op_stage_push_2">第 2/2 步：正在设备上安装 — %1$s</string>
+    <string name="op_stage_apk_left">APK 已保留在设备上：%1$s（可删除）</string>
+    <string name="op_nr_timeout">%1$d 秒内无响应</string>
+    <string name="op_nr_closed">连接已关闭，未收到响应</string>
+    <string name="op_err_no_result">设备未返回安装结果</string>
+</resources>

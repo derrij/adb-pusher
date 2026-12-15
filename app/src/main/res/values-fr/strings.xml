@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Connection status (top bar) -->
+    <string name="status_connected">Connecté</string>
+    <string name="status_failed">Échec de connexion</string>
+    <string name="status_unknown">Non connecté</string>
+
+    <!-- Sections -->
+    <string name="section_device">Appareil</string>
+    <string name="section_files">Fichiers</string>
+    <string name="section_log">Journal</string>
+
+    <!-- Device section -->
+    <string name="target_label">IP ou IP:port</string>
+    <string name="btn_scan">Chercher</string>
+    <string name="btn_check">Tester</string>
+    <string name="devices_hint">Les appareils avec ADB via Wi-Fi apparaîtront ici : mDNS les recherche automatiquement, « Chercher » analyse le sous-réseau.</string>
+    <string name="device_source_scan">analyse</string>
+    <string name="device_source_mdns">mDNS</string>
+    <string name="device_tls_note">%1$s · TLS — association requise (pas encore prise en charge)</string>
+    <string name="cd_selected">Sélectionné</string>
+
+    <!-- Files section -->
+    <string name="btn_clear">Vider</string>
+    <string name="btn_add_files">Ajouter</string>
+    <plurals name="importing_files">
+        <item quantity="one">Copie de %d fichier…</item>
+        <item quantity="many">Copie de %d fichiers…</item>
+        <item quantity="other">Copie de %d fichiers…</item>
+    </plurals>
+    <string name="install_apks_title">Installer les APK</string>
+    <string name="install_apks_on">Les APK seront installés (adb install -r)</string>
+    <string name="install_apks_off">Les APK seront copiés comme des fichiers ordinaires</string>
+    <string name="dest_dir_label">Dossier sur l\'appareil (pour l\'envoi)</string>
+    <string name="summary_to_install">À installer : %d</string>
+    <string name="summary_to_push">À envoyer : %d</string>
+    <string name="btn_start">Démarrer</string>
+    <string name="btn_retry">Relancer les échecs</string>
+    <string name="run_all_done">Tout est terminé</string>
+    <string name="empty_title">La file est vide</string>
+    <string name="empty_body">Ajoutez un ou plusieurs fichiers / APK : ils seront traités l\'un après l\'autre. Vous pouvez aussi utiliser « Partager » depuis une autre application.</string>
+    <string name="item_action_install">installer</string>
+    <string name="item_action_push">envoyer</string>
+    <string name="item_installed">installé</string>
+    <string name="item_pushed">→ %1$s</string>
+    <string name="item_cancelled">annulé</string>
+    <string name="cd_done">Terminé</string>
+    <string name="cd_failed">Erreur</string>
+    <string name="cd_cancelled">Annulé</string>
+    <string name="cd_remove">Retirer de la file</string>
+
+    <!-- Busy banner -->
+    <string name="btn_cancel">Annuler</string>
+    <string name="busy_cancelling">Annulation…</string>
+    <string name="op_connect">Connexion</string>
+    <string name="op_scan">Recherche d\'appareils</string>
+    <string name="op_transfer">Transfert</string>
+    <string name="busy_file_progress">Fichier %1$d sur %2$d</string>
+
+    <!-- Log card -->
+    <string name="log_empty">Rien pour l\'instant</string>
+    <string name="cd_clear_log">Effacer le journal</string>
+    <string name="cd_expand">Développer</string>
+    <string name="cd_collapse">Réduire</string>
+
+    <!-- Language -->
+    <string name="cd_language">Langue</string>
+    <string name="lang_system">Langue du système</string>
+
+    <!-- Log messages (UI) -->
+    <string name="log_cancelled">%1$s : annulé</string>
+    <string name="log_cancel_requested">Annulation demandée…</string>
+    <string name="log_device_found">Trouvé (%1$s) : %2$s</string>
+    <string name="log_added">Ajouté : %1$s (%2$s)</string>
+    <string name="err_read_file">Erreur de lecture du fichier : %1$s</string>
+    <string name="err_open_file">Impossible d\'ouvrir %1$s</string>
+    <string name="log_connected">Connecté à %1$s — %2$s</string>
+    <string name="log_scan_start">Analyse du sous-réseau (port 5555)…</string>
+    <string name="log_scan_done">Analyse terminée, trouvés : %d</string>
+    <string name="log_installing">Installation de %1$s…</string>
+    <string name="log_pushing">Envoi de %1$s…</string>
+    <string name="log_no_connection_skip">Pas de connexion à %1$s — fichiers restants ignorés</string>
+    <string name="summary_done">Terminés : %1$d sur %2$d</string>
+    <string name="summary_failed">, erreurs : %d</string>
+    <string name="summary_skipped">, ignorés : %d</string>
+
+    <!-- ADB connection -->
+    <string name="adb_log_eof">← connexion fermée avant la réponse (EOF)</string>
+    <string name="adb_err_closed">L\'appareil a fermé la connexion. Confirmez la connexion (empreinte de la clé) sur l\'écran de l\'appareil cible.</string>
+    <string name="adb_log_timeout">← délai d\'attente de réponse dépassé lors de la connexion</string>
+    <string name="adb_err_timeout">L\'appareil n\'a pas répondu à la négociation en %1$d s. Vérifiez que le port est ouvert, que le PC est déconnecté de l\'appareil (adbd n\'accepte qu\'une seule connexion) et qu\'aucune demande de confirmation n\'est affichée sur l\'écran de l\'appareil.</string>
+    <string name="adb_log_stls">← STLS : l\'appareil exige TLS (débogage sans fil)</string>
+    <string name="adb_err_stls">L\'appareil a demandé TLS (mode débogage sans fil). Activez le mode TCP simple : `adb tcpip 5555` depuis un PC ou via une application root/Shizuku.</string>
+    <string name="adb_log_auth_sign">← AUTH(TOKEN, %1$d octets) — envoi de la signature de la clé</string>
+    <string name="adb_log_auth_pubkey">← AUTH(TOKEN) à nouveau — envoi de la clé publique ; CONFIRMEZ la connexion sur l\'écran de l\'appareil !</string>
+    <string name="adb_log_auth_wait">← AUTH(TOKEN) — en attente de la confirmation de l\'empreinte sur l\'appareil…</string>
+    <string name="adb_err_service_rejected">Service \'%1$s\' refusé : %2$s</string>
+    <string name="adb_err_eof">Fin de flux inattendue depuis l\'appareil</string>
+    <string name="adb_err_stream_closed">Flux fermé par l\'appareil</string>
+    <string name="adb_log_clse">← CLSE : flux fermé par l\'appareil</string>
+    <string name="adb_err_service">Service : %1$s</string>
+
+    <!-- ADB operations -->
+    <string name="op_err_file_not_found">Fichier introuvable : %1$s</string>
+    <string name="op_err_write_rejected">L\'appareil a refusé l\'écriture : %1$s</string>
+    <string name="op_err_apk_empty">Aucun APK sélectionné ou APK vide</string>
+    <string name="op_err_install_cancelled">installation annulée</string>
+    <string name="op_stage_stream_fallback">L\'installation en flux n\'a reçu aucune réponse (%1$s). Tentative d\'installation par envoi…</string>
+    <string name="op_err_no_response">L\'appareil n\'a pas répondu%1$s. Vérifiez l\'écran de l\'appareil cible : une boîte de dialogue de confirmation d\'installation est peut-être affichée. Sur Xiaomi/Redmi/HyperOS, il faut souvent activer « Installer via USB » dans les options pour les développeurs.</string>
+    <string name="op_stage_service_opened">Service ouvert : %1$s</string>
+    <string name="op_err_sent_mismatch">%1$d octets envoyés sur %2$d</string>
+    <string name="op_stage_apk_sent">APK envoyé (%1$d octets) — en attente de la réponse de l\'appareil…</string>
+    <string name="op_stage_push_1">Étape 1/2 : écriture de l\'APK sur l\'appareil → %1$s</string>
+    <string name="op_stage_push_2">Étape 2/2 : installation sur l\'appareil — %1$s</string>
+    <string name="op_stage_apk_left">L\'APK reste sur l\'appareil : %1$s (peut être supprimé)</string>
+    <string name="op_nr_timeout">aucune réponse en %1$d s</string>
+    <string name="op_nr_closed">connexion fermée sans réponse</string>
+    <string name="op_err_no_result">l\'appareil n\'a renvoyé aucun résultat d\'installation</string>
+</resources>
